@@ -1,0 +1,8 @@
+packages:
+  - 'apps/*'
+
+# pnpm 12 blocks postinstall scripts by default. esbuild's script only wires up
+# its CLI bin (the JS API used by Vite works without it), but approving it
+# keeps `pnpm install` exit-clean for CI.
+allowBuilds:
+  esbuild: true

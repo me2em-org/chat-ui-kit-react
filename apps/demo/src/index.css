@@ -1,0 +1,11 @@
+/* Pull in the UI-kit's full style system (Tailwind v4 + theme tokens + the
+   leteem/besafe/minimal themes + base + .chat-markdown). Importing source
+   gives HMR on theme/CSS edits. */
+@import "../../../src/styles/globals.css";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
